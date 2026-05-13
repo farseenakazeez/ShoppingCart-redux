@@ -1,0 +1,51 @@
+header {
+    display: flex;
+    height: 70px;
+    align-items: center;
+    max-width: 1200px;
+    margin: auto;
+    border-bottom: 1px solid #EEEEEE;
+    font-size: 15px;
+    padding: 0px 15px;
+    padding-top: 15px;
+  }
+  
+  .logo{
+    display: flex;
+    align-items: center;
+    gap:6px;
+    flex:1;
+  }
+  .logo img{
+    max-width: 40px;
+    margin-right: 5px;
+  }
+  .navigation{
+  
+  display: flex;
+  justify-content: center;
+  flex:1;
+  }
+  
+  .navigation .link{
+    padding: 10px;
+    margin:0 8px;
+  }
+  
+  .navigation .link.active{
+    background-color: #EEEEEE;
+    border-radius: 5px;
+  }
+  
+  .items{
+    text-align: right;
+    font-weight: 500;
+    min-width: 70px;
+    flex:1;
+  }
+  
+  @media screen and (max-width: 680px) {
+    .navigation{
+        display: none;
+    }
+  }
